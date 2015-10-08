@@ -18,6 +18,11 @@ CODAP records the x and y coordinates of your measurements as well as the counts
 
 Use data to help you figure out where the speck is.
 
+## Levels and Parameters
+We can imagine different levels of the game getting harder as we adjust parameters. These include the intrinsic strength of the source, your maximum dose, and the "radius" of the collector.
+
+As of 8 October 2015, the dosage limit is 20,000 units (way more than you need!) and the collector radius is 2 units. 
+
 ## Questions and Issues
 
 * As you play, think about the strategy you are using. How do you like it? What other strategies can you imagine? Do any of them relate to data science? 
@@ -29,3 +34,5 @@ Use data to help you figure out where the speck is.
 * In fact, the speck is somewhere in the square [(25, 25), (75, 75)]. Should that be a different color?
 
 * Should we see "ghosts" of past measurement locations in the game, or should we rely on the users to make the relevant graph?
+
+* We're using abstract coordinates that go up to 100 in each direction. Should we make a reasonably-size laboratory room (say 10 m by 10 m) and use actual units?
