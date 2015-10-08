@@ -35,4 +35,6 @@ As of 8 October 2015, the dosage limit is 20,000 units (way more than you need!)
 
 * Should we see "ghosts" of past measurement locations in the game, or should we rely on the users to make the relevant graph?
 
+* Do you want a grid on the screen? Live, updating coordinates as you move your mouse?
+
 * We're using abstract coordinates that go up to 100 in each direction. Should we make a reasonably-size laboratory room (say 10 m by 10 m) and use actual units?
