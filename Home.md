@@ -1,4 +1,4 @@
-# Welcome to the data-science-games wiki!
+# Welcome to the DSG wiki!
 
 This wiki is all about the "data interactives" for the Data Science Games (DSG) project, which are all, of course, games. 
 
