@@ -27,7 +27,7 @@ As of 8 October 2015, the dosage limit is 20,000 units (way more than you need!)
 
 * As you play, think about the strategy you are using. How do you like it? What other strategies can you imagine? Do any of them relate to data science? 
 
-* There are conflicting considerations in the play of the game. I (Tim) am usually inclined to let students flounder around and figure them out themselves; in a class, as a teacher, I would stop after a few minutes and let students describe them. Is that a good plan? Or would it be better to lay some of the tensions out ahead of time? (e.g., The closer you are to the source, the more radiation exposure you get.)
+* There are conflicting considerations in the play of the game. I (Tim) am usually inclined to let students flounder around and figure them out themselves; in a class, as a teacher, I would stop after a few minutes and let students describe them. Is that a good plan? Or would it be better to lay some of the tensions out ahead of time? (e.g., do we tell them up front that the closer you are to the source, the more radiation exposure you get—or do we let them discover it themselves, possibly at the cost of losing some games?)
 
 * What isotope is it? Can we connect this scenario to actual materials? Can a microscopic speck be that dangerous? What _are_ the units of radiation exposure, and what do they really mean?
 
