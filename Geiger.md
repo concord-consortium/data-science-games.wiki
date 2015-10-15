@@ -36,8 +36,8 @@ As of 8 October 2015, the dosage limit is 20,000 units (way more than you need!)
 * Should we see "ghosts" of past measurement locations in the game, or should we rely on the users to make the relevant graph?
 
 * Should the player have to specify that they're "going for it" and trying to collect the source?   
-Pro: they would probably have to use a different device, and think about it differently.  
-Con: that requires more widgetry and explanation.
+Pro: in real life, they would probably have to use a different device, and think about it differently.  
+Con: that requires more widgetry and explanation. Current version is parsimonious :)
 
 * Do you want a grid on the screen? Live, updating coordinates as you move your mouse?
 
